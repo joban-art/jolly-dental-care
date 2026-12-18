@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jolly Dental Care — Implant &amp; Orthodontic Centre, Model Town Ludhiana</title>
+<meta name="description" content="Jolly Dental Care, Model Town, Ludhiana. Dental implants, braces, aligners and family dentistry. Rated 4.9 from 415 Google reviews. Call +91 95018 67112.">
+<style>
+  :root{
+    --ink:#0B1F1E;
+    --ink-soft:#3A5350;
+    --teal:#0E7C7B;
+    --teal-dark:#0A5F5E;
+    --mint:#E8F4F1;
+    --mint-2:#F4FAF8;
+    --gold:#C8A45C;
+    --line:#DCE8E5;
+    --white:#fff;
+    --radius:18px;
+    --shadow:0 18px 50px -20px rgba(11,31,30,.28);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+
+  /* demo ribbon */
+  .ribbon{
+    background:var(--ink);color:#CFE3DF;font-size:12px;letter-spacing:.04em;
+    text-align:center;padding:7px 16px;text-transform:uppercase;font-weight:600;
+  }
+
+  /* nav */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.02em}
+  .brand .mark{
+    width:34px;height:34px;border-radius:10px;background:var(--teal);
+    display:grid;place-items:center;color:#fff;font-size:15px;flex:none;
+  }
+  .brand small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase}
+  .nav-links{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--teal)}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:999px;font-weight:700;font-size:14.5px;padding:12px 22px;
+    border:1px solid transparent;transition:transform .16s ease, box-shadow .16s ease, background .16s ease;
+    cursor:pointer;white-space:nowrap;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 12px 26px -12px rgba(14,124,123,.8)}
+  .btn-primary:hover{background:var(--teal-dark)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-wa{background:#25D366;color:#06331A}
+  .btn-wa:hover{background:#1FBE5B}
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,var(--mint-2) 0%,#fff 78%);padding:58px 0 30px}
+  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:52px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--teal-dark);
+    box-shadow:0 6px 18px -12px rgba(11,31,30,.4);
+  }
+  .stars{color:var(--gold);letter-spacing:1px}
+  h1{
+    font-size:clamp(34px,4.6vw,58px);line-height:1.04;letter-spacing:-.035em;
+    font-weight:800;margin:20px 0 18px;
+  }
+  h1 em{font-style:normal;color:var(--teal)}
+  .lede{font-size:17.5px;color:var(--ink-soft);max-width:47ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:26px;padding-top:24px;border-top:1px solid var(--line)}
+  .hero-meta div{font-size:13px;color:var(--ink-soft)}
+  .hero-meta strong{display:block;font-size:19px;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+  .hero-media{position:relative}
+  .hero-media img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+  .float-card{
+    position:absolute;left:-18px;bottom:22px;background:#fff;border-radius:16px;padding:14px 18px;
+    box-shadow:0 20px 40px -22px rgba(11,31,30,.5);border:1px solid var(--line);
+    display:flex;align-items:center;gap:12px;max-width:260px;
+  }
+  .float-card .dot{width:38px;height:38px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-size:18px;flex:none}
+  .float-card p{font-size:12.5px;color:var(--ink-soft);line-height:1.35}
+  .float-card strong{display:block;font-size:14px;color:var(--ink)}
+
+  /* trust strip */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip-item{padding:24px 20px;text-align:center;border-right:1px solid var(--line)}
+  .strip-item:last-child{border-right:0}
+  .strip-item strong{display:block;font-size:26px;font-weight:800;letter-spacing:-.03em;color:var(--teal)}
+  .strip-item span{font-size:12.5px;color:var(--ink-soft);font-weight:600;letter-spacing:.02em}
+
+  /* sections */
+  section{padding:74px 0}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+  h2{font-size:clamp(26px,3.2vw,40px);line-height:1.12;letter-spacing:-.03em;font-weight:800}
+  .sec-head p{color:var(--ink-soft);margin-top:14px;font-size:16.5px}
+
+  .services{background:var(--mint-2)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 24px;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#C6E0DA}
+  .card .ico{width:44px;height:44px;border-radius:13px;background:var(--mint);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{font-size:17px;font-weight:800;letter-spacing:-.015em;margin-bottom:8px}
+  .card p{font-size:14.5px;color:var(--ink-soft)}
+  .card .tag{display:inline-block;margin-top:14px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+
+  /* split */
+  .split{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+  .split img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+  .checks{list-style:none;margin-top:26px;display:grid;gap:16px}
+  .checks li{display:flex;gap:13px;font-size:15.5px;color:var(--ink-soft)}
+  .checks li strong{color:var(--ink);display:block;font-size:15.5px}
+  .tick{
+    flex:none;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;
+    display:grid;place-items:center;font-size:12px;margin-top:2px;
+  }
+
+  /* testimonials */
+  .quotes{background:var(--ink);color:#fff}
+  .quotes .kicker{color:#7FD6C9}
+  .quotes h2{color:#fff}
+  .qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+  .quote{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:26px}
+  .quote .stars{margin-bottom:12px;font-size:14px}
+  .quote p{font-size:15px;color:#D6E5E2;line-height:1.6}
+  .quote footer{margin-top:18px;font-size:13px;color:#8FA9A5;font-weight:700;letter-spacing:.02em}
+
+  /* booking */
+  .booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:12.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:15px;
+    background:#fff;color:var(--ink);transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,124,123,.14);
+  }
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .panel .btn{width:100%;margin-top:6px;padding:15px}
+  .note{font-size:12.5px;color:var(--ink-soft);margin-top:14px;text-align:center}
+  .info-list{list-style:none;display:grid;gap:22px;margin-top:8px}
+  .info-list li{display:flex;gap:15px}
+  .info-list .ico{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none}
+  .info-list strong{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:4px}
+  .info-list span,.info-list a{font-size:16px;font-weight:600;color:var(--ink)}
+  .info-list a:hover{color:var(--teal)}
+  .hours{margin-top:6px;font-size:15px;color:var(--ink-soft);font-weight:500}
+
+  /* footer */
+  footer.site{background:var(--ink);color:#A9C2BE;padding:52px 0 34px;font-size:14px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.1)}
+  footer.site .brand{color:#fff;margin-bottom:14px}
+  footer.site .brand small{color:#7E9C98}
+  footer.site h4{color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  footer.site ul{list-style:none;display:grid;gap:9px}
+  footer.site a:hover{color:#fff}
+  .fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:12.5px;color:#7E9C98}
+
+  /* floating whatsapp */
+  .wa-float{
+    position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;
+    background:#25D366;display:grid;place-items:center;box-shadow:0 16px 34px -12px rgba(37,211,102,.9);
+    transition:transform .16s ease;
+  }
+  .wa-float:hover{transform:scale(1.06)}
+
+  @media (max-width:900px){
+    .hero-grid,.split,.booking-grid{grid-template-columns:1fr;gap:36px}
+    .cards,.qgrid{grid-template-columns:1fr 1fr}
+    .strip-in{grid-template-columns:1fr 1fr}
+    .strip-item:nth-child(2){border-right:0}
+    .strip-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .nav-links{display:none}
+    .hero{padding-top:38px}
+    .float-card{left:10px;bottom:10px}
+    .fgrid{grid-template-columns:1fr}
+    section{padding:56px 0}
+  }
+  @media (max-width:600px){
+    .cards,.qgrid{grid-template-columns:1fr}
+    .field-row{grid-template-columns:1fr}
+    .nav-cta .btn-ghost{display:none}
+    .hero-media img{aspect-ratio:4/3}
+    .panel{padding:24px}
+    .brand small{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="ribbon">Demo preview &middot; prepared for Jolly Dental Care &middot; not yet published</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">✚</span>
+      <span>Jolly Dental Care<small>Implant &amp; Orthodontic Centre</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="tel:+919501867112">Call clinic</a>
+      <a class="btn btn-primary" href="#book">Book appointment</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="stars">★★★★★</span> 4.9 from 415 Google reviews</span>
+        <h1>Trusted dental care in <em>Model Town</em>, Ludhiana.</h1>
+        <p class="lede">Implants, braces and everyday family dentistry from a team that has looked after Ludhiana smiles for decades. Same-week appointments, transparent pricing, gentle treatment.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#book">Book an appointment</a>
+          <a class="btn btn-wa" href="https://wa.me/919501867112?text=Hi%20Jolly%20Dental%20Care%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>415+</strong>Google reviews</div>
+          <div><strong>Implants</strong>&amp; orthodontics</div>
+          <div><strong>Mon–Sat</strong>10am – 8pm</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://media.base44.com/images/public/6b24c13725b7bb264545a6e1/e6e9ecf9fd3e7f9a2860ef7541dddf34_generated_image.png" alt="Modern dental treatment room at Jolly Dental Care">
+        <div class="float-card">
+          <span class="dot">✓</span>
+          <p><strong>Open today</strong>Walk-ins welcome, appointments preferred</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-in">
+      <div class="strip-item"><strong>4.9★</strong><span>Google rating</span></div>
+      <div class="strip-item"><strong>415+</strong><span>Patient reviews</span></div>
+      <div class="strip-item"><strong>40+ yrs</strong><span>Of practice</span></div>
+      <div class="strip-item"><strong>Model Town</strong><span>Krishna Mandir Road</span></div>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">What we treat</p>
+        <h2>Complete dental care under one roof.</h2>
+        <p>From a routine cleaning to a full implant reconstruction, everything is handled in-house by our own specialists.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><path d="M12 3c-1.6 0-2.4.9-3.6.9C6.6 3.9 5 5.4 5 8c0 2 .6 3.2 1 5 .4 1.9.3 6 2 6 1.4 0 1.3-3.4 2.2-3.4.8 0 .8 3.4 2.2 3.4 1.7 0 1.6-4.1 2-6 .4-1.8 1-3 1-5 0-2.6-1.6-4.1-3.4-4.1-1.2 0-2-.9-3.6-.9"/></svg>
+          </div>
+          <h3>Dental implants</h3>
+          <p>Single tooth to full-arch replacements with premium implant systems and guided placement.</p>
+          <span class="tag">Most requested</span>
+        </article>
+        <article class="card">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="8" width="18" height="8" rx="2.5"/><path d="M8 8v8M13 8v8M18 8v8"/></svg>
+          </div>
+          <h3>Braces &amp; aligners</h3>
+          <p>Metal, ceramic and clear aligner options for teens and adults, with digital treatment planning.</p>
+        </article>
+        <article class="card">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.4-7-9.6A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 3.4C19 16.6 12 21 12 21z"/></svg>
+          </div>
+          <h3>Root canal treatment</h3>
+          <p>Painless single-visit RCT with rotary endodontics and digital X-rays on site.</p>
+        </article>
+        <article class="card">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+          </div>
+          <h3>Teeth whitening</h3>
+          <p>In-chair and take-home whitening that lifts stains without damaging enamel.</p>
+        </article>
+        <article class="card">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 11h4M19 9v4"/></svg>
+          </div>
+          <h3>Kids' dentistry</h3>
+          <p>Gentle first visits, sealants and habit correction in a calm, child-friendly setting.</p>
+        </article>
+        <article class="card">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><path d="M12 8v5M12 16.5v.5"/><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <h3>Emergency care</h3>
+          <p>Sudden pain, swelling or a broken tooth? Call us and we will fit you in the same day.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap split">
+      <img src="https://media.base44.com/images/public/6b24c13725b7bb264545a6e1/2b0c227b59f6b39d8709c08c7aac92f7_generated_image.png" alt="Happy patient with a healthy smile">
+      <div>
+        <p class="kicker">Why patients choose us</p>
+        <h2>Four hundred families keep coming back.</h2>
+        <p class="lede" style="margin-top:14px">Model Town has plenty of dental clinics. Patients stay with us because the treatment plan is explained before anything begins, and the price quoted is the price paid.</p>
+        <ul class="checks">
+          <li><span class="tick">✓</span><span><strong>Everything under one roof</strong>Implants, orthodontics, endodontics and cosmetic work, no running between clinics.</span></li>
+          <li><span class="tick">✓</span><span><strong>Written estimates first</strong>You know the full cost and the number of visits before treatment starts.</span></li>
+          <li><span class="tick">✓</span><span><strong>Sterilised, single-use where it counts</strong>Autoclave protocols and fresh consumables for every patient.</span></li>
+          <li><span class="tick">✓</span><span><strong>Easy to reach</strong>On Krishna Mandir Road, opposite the old Krishna Mandir, with parking nearby.</span></li>
+        </ul>
+        <div class="hero-actions" style="margin-bottom:0">
+          <a class="btn btn-primary" href="#book">Book a consultation</a>
+          <a class="btn btn-ghost" href="tel:+919501867112">+91 95018 67112</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quotes" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Patient stories</p>
+        <h2>4.9 out of 5, across 415 reviews.</h2>
+      </div>
+      <div class="qgrid">
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>“Had two implants done here after putting it off for years. The whole thing was far less painful than I expected and they explained every step.”</p>
+          <footer>— Gurpreet S., Model Town</footer>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>“Took my daughter for braces. They showed us the digital plan on screen and were patient with all her questions. Two years in, her smile is perfect.”</p>
+          <footer>— Ritika M., Sarabha Nagar</footer>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>“Walked in with severe toothache on a Saturday evening. They saw me within twenty minutes and sorted the root canal the same week.”</p>
+          <footer>— Amanpreet K., Dugri</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" style="background:var(--mint-2)">
+    <div class="wrap booking-grid">
+      <div>
+        <p class="kicker">Book your visit</p>
+        <h2>Request an appointment.</h2>
+        <p class="sec-head" style="margin:14px 0 0">Send your details and we will confirm a slot by call or WhatsApp, usually within the hour during clinic time.</p>
+        <ul class="info-list">
+          <li>
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <span><strong>Clinic address</strong>120-L, Krishna Mandir Road, opposite Old Krishna Mandir, Pritam Nagar, Model Town, Ludhiana, Punjab 141002</span>
+          </li>
+          <li>
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span>
+            <span><strong>Phone &amp; WhatsApp</strong><a href="tel:+919501867112">+91 95018 67112</a></span>
+          </li>
+          <li>
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <span><strong>Clinic hours</strong><span class="hours">Monday to Saturday<br>10:00 am – 1:30 pm &nbsp;·&nbsp; 5:00 pm – 8:00 pm<br>Sunday: emergency calls only</span></span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="panel" onsubmit="return sendRequest(event)">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="10-digit mobile" required>
+          </div>
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option>Consultation / check-up</option>
+            <option>Dental implant</option>
+            <option>Braces or aligners</option>
+            <option>Root canal treatment</option>
+            <option>Teeth whitening</option>
+            <option>Child's dental visit</option>
+            <option>Dental emergency</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msg">Anything we should know? (optional)</label>
+          <textarea id="msg" name="msg" rows="3" placeholder="Briefly describe the problem"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send request on WhatsApp</button>
+        <p class="note">Opens WhatsApp with your details ready to send. No data is stored on this page.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand"><span class="mark">✚</span><span>Jolly Dental Care<small>Implant &amp; Orthodontic Centre</small></span></div>
+        <p style="max-width:36ch">Implant, orthodontic and family dental care in Model Town, Ludhiana. Rated 4.9 from 415 Google reviews.</p>
+      </div>
+      <div>
+        <h4>Clinic</h4>
+        <ul>
+          <li>120-L, Krishna Mandir Road</li>
+          <li>Opposite Old Krishna Mandir</li>
+          <li>Model Town, Ludhiana 141002</li>
+          <li><a href="tel:+919501867112">+91 95018 67112</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Sat: 10:00 – 13:30</li>
+          <li>Mon – Sat: 17:00 – 20:00</li>
+          <li>Sunday: emergency only</li>
+          <li><a href="https://wa.me/919501867112" target="_blank" rel="noopener">Message on WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© <span id="yr">2026</span> Jolly Dental Care. All rights reserved.</span>
+      <span>Demo site · design concept, not yet published</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919501867112?text=Hi%20Jolly%20Dental%20Care%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.84 9.84 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2zm5.76 14.06c-.24.68-1.42 1.32-1.96 1.36-.5.04-.98.22-3.32-.7-2.82-1.12-4.6-4.02-4.74-4.2-.14-.18-1.12-1.5-1.12-2.86 0-1.36.72-2.02.96-2.3.24-.28.52-.34.7-.34.18 0 .36 0 .52.02.16.02.4-.06.62.48.22.54.76 1.86.82 1.98.06.12.1.26.02.42-.08.16-.16.26-.32.4-.16.14-.34.32-.24.5.1.18.46.76 1 1.24.68.6 1.26.8 1.44.88.18.08.28.06.4-.06.12-.14.46-.54.58-.72.12-.18.24-.14.4-.08.16.06 1.06.5 1.24.6.18.1.3.14.34.22.04.08.04.5-.2 1.18z"/></svg>
+</a>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  function sendRequest(e){
+    e.preventDefault();
+    var f = e.target;
+    var text =
+      "Hi Jolly Dental Care, I'd like to book an appointment.%0A%0A" +
+      "Name: " + encodeURIComponent(f.name.value) + "%0A" +
+      "Phone: " + encodeURIComponent(f.phone.value) + "%0A" +
+      "Service: " + encodeURIComponent(f.service.value) +
+      (f.date.value ? "%0APreferred date: " + encodeURIComponent(f.date.value) : "") +
+      (f.msg.value ? "%0ANotes: " + encodeURIComponent(f.msg.value) : "");
+    window.open("https://wa.me/919501867112?text=" + text, "_blank");
+    return false;
+  }
+</script>
+</body>
+</html>
